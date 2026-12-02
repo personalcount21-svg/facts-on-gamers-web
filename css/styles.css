@@ -1157,4 +1157,147 @@ button.org-role-box {
   .brand-asset-box img {
     max-width: 100%;
   }
+}/* Mercado Objetivo (4 recuadros) */
+.target-geo {
+  border-top: 4px solid #1ef6ff;
+}
+
+.target-demo {
+  border-top: 4px solid #4c58ff;
+}
+
+.target-psico {
+  border-top: 4px solid #8a3ffc;
+}
+
+.target-conduct {
+  border-top: 4px solid #ff0b7e;
+}
+
+/* Plan Financiero Detallado ($80.000 USD) */
+.finance-top-summary {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.finance-capital-box {
+  background: var(--bg-card);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 16px;
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.finance-amount {
+  font-size: clamp(1.7rem, 2.8vw, 2.2rem);
+  font-weight: 900;
+  line-height: 1.15;
+  margin: 0.35rem 0 0.5rem;
+  background: var(--fog-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.finance-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.finance-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.finance-table th,
+.finance-table td {
+  padding: 0.75rem 0.85rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  color: #334155;
+}
+
+.finance-table th {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-dark);
+  background: var(--bg-card);
+}
+
+.finance-cell-amount {
+  font-weight: 800;
+  color: var(--text-dark) !important;
+  white-space: nowrap;
+}
+
+.finance-cell-pct {
+  font-weight: 800;
+  color: #4c58ff !important;
+  white-space: nowrap;
+}
+
+/* Metas en recuadros separados */
+.goal-metric {
+  font-size: 1.55rem;
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 0.35rem;
+  background: var(--fog-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Matriz BCG en 4 recuadros separados */
+.bcg-axis-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4c58ff;
+  margin-bottom: 0.35rem;
+}
+
+.bcg-product {
+  color: var(--text-dark) !important;
+  margin-bottom: 0.45rem !important;
+}
+
+.bcg-estrella {
+  border-top: 4px solid #1ef6ff;
+}
+
+.bcg-interrogante {
+  border-top: 4px solid #ff0b7e;
+}
+
+.bcg-vaca {
+  border-top: 4px solid #4c58ff;
+}
+
+.bcg-perro {
+  border-top: 4px solid #8a3ffc;
+}
+
+@media (max-width: 820px) {
+  .finance-top-summary {
+    grid-template-columns: 1fr;
+  }
+}/* Etiqueta de título / especialización en organigrama */
+.org-role-degree {
+  display: inline-block;
+  margin-top: 0.45rem;
+  padding: 0.24rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  background: rgba(76, 88, 255, 0.08);
+  border: 1px solid rgba(76, 88, 255, 0.2);
 }
