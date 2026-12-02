@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const currentPage = window.location.pathname.split("/").pop() || "index.html";
+  const rawPage = decodeURIComponent(window.location.pathname.split("/").pop() || "index.html");
+  const currentPage = rawPage || "index.html";
   const navLinks = document.querySelectorAll(".nav-links a");
 
   navLinks.forEach((link) => {
@@ -52,7 +53,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const zoomTriggers = document.querySelectorAll(".brand-zoom-trigger, .role-card-trigger");
 
   if (lightbox && lightboxTitle && lightboxDesc && zoomTriggers.length > 0) {
+    let lastTrigger = null;
     let roleTagEl = lightbox.querySelector(".lightbox-role-badge");
+
     if (!roleTagEl) {
       roleTagEl = document.createElement("span");
       roleTagEl.className = "lightbox-role-badge";
@@ -60,12 +63,13 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     const openLightbox = (trigger) => {
+      lastTrigger = trigger;
       const img = trigger.querySelector("img");
       const roleText = trigger.getAttribute("data-role") || "";
 
       if (lightboxImg) {
         if (img) {
-          lightboxImg.src = img.getAttribute("src");
+          lightboxImg.src = img.getAttribute("src") || "";
           lightboxImg.alt = img.getAttribute("alt") || "";
           lightboxImg.style.display = "block";
         } else {
@@ -87,13 +91,22 @@ document.addEventListener("DOMContentLoaded", () => {
       lightboxDesc.textContent = trigger.getAttribute("data-desc") || "";
       lightbox.classList.add("is-open");
       lightbox.setAttribute("aria-hidden", "false");
+
+      if (lightboxClose) {
+        lightboxClose.focus();
+      }
     };
 
     const closeLightbox = () => {
+      if (!lightbox.classList.contains("is-open")) return;
       lightbox.classList.remove("is-open");
       lightbox.setAttribute("aria-hidden", "true");
       if (lightboxImg) {
         lightboxImg.removeAttribute("src");
+      }
+      if (lastTrigger && typeof lastTrigger.focus === "function") {
+        lastTrigger.focus();
+        lastTrigger = null;
       }
     };
 
@@ -106,6 +119,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && lightbox.classList.contains("is-open")) {
+        event.stopPropagation();
         closeLightbox();
       }
     });

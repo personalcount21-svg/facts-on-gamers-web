@@ -25,9 +25,18 @@
         aria-expanded="false"
         aria-controls="navDrawer"
       >
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
+        <svg class="gamepad-icon" viewBox="0 0 28 20" width="26" height="20" aria-hidden="true">
+          <path
+            d="M7.2 3.5h13.6c3.3 0 5.7 2.5 6.1 6.2l.8 6.4c.2 1.8-1.2 3.4-3 3.4-1.1 0-2.1-.6-2.6-1.5l-1.5-2.7H10.3l-1.5 2.7c-.5.9-1.5 1.5-2.6 1.5-1.8 0-3.2-1.6-3-3.4l.8-6.4c.4-3.7 2.8-6.2 6.1-6.2Z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+          />
+          <path d="M8.5 8v4M6.5 10h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          <circle cx="19.5" cy="9" r="1.3" fill="currentColor" />
+          <circle cx="17.2" cy="11.2" r="1.3" fill="currentColor" />
+        </svg>
       </button>
 
       <nav class="nav-links" id="navDrawer" aria-label="Navegación principal">
@@ -47,11 +56,80 @@
       <div class="container">
         <span class="eyebrow">Clientes y Datos</span>
         <h1>Buyer Persona y Estadísticas</h1>
-        <p class="lead">Segmentación del mercado objetivo de Facts On Gamers (F.O.G.) y resultados estadísticos reales de la encuesta.</p>
+        <p class="lead">Perfilado de entrevista, segmentación del mercado objetivo de Facts On Gamers (F.O.G.) y resultados estadísticos reales de la encuesta.</p>
       </div>
     </div>
 
-    <!-- TEMA 1: MERCADO OBJETIVO EN 4 RECUADROS -->
+    <!-- 1. PERFILADO DE LA ENTREVISTA -->
+    <section class="page-section">
+      <div class="container">
+        <div class="section-intro">
+          <span class="eyebrow">Investigación Cualitativa</span>
+          <h2>Perfilado de la Entrevista</h2>
+          <p class="lead">Espacio reservado para la fotografía del sujeto entrevistado y los hallazgos clave de la entrevista.</p>
+        </div>
+
+        <article class="rgb-card interview-profile-card">
+          <div class="interview-profile-top">
+            <figure class="interview-photo-box">
+              <div class="interview-photo-placeholder">
+                <span class="interview-photo-icon">📷</span>
+                <strong>Foto del Sujeto</strong>
+                <span>Espacio reservado para imagen</span>
+              </div>
+              <!-- Cuando tengas la foto, reemplaza el div.interview-photo-placeholder por:
+              <img src="images/buyer-persona.jpg" alt="Foto del sujeto entrevistado para Facts On Gamers" />
+              -->
+              <figcaption>Sujeto entrevistado · F.O.G.</figcaption>
+            </figure>
+
+            <div class="interview-meta-panel">
+              <div class="buyer-coming-header">
+                <h3>Ficha del Perfilado</h3>
+                <span class="coming-badge">Pendiente de entrevista</span>
+              </div>
+              <p>Completa aquí los datos del entrevistado y la síntesis de su experiencia al comprar hardware, periféricos o tecnología.</p>
+
+              <div class="interview-fields-grid">
+                <div class="buyer-slot">
+                  <span class="buyer-slot-tag">Nombre o Pseudónimo</span>
+                  <p>[Completar nombre / alias del entrevistado]</p>
+                </div>
+                <div class="buyer-slot">
+                  <span class="buyer-slot-tag">Edad y Ocupación</span>
+                  <p>[Ej. 20 años · Estudiante / Gamer / Creador]</p>
+                </div>
+                <div class="buyer-slot">
+                  <span class="buyer-slot-tag">Ciudad / Ubicación</span>
+                  <p>[Ej. Manta, Manabí, Ecuador]</p>
+                </div>
+                <div class="buyer-slot">
+                  <span class="buyer-slot-tag">Setup y Nivel de Uso</span>
+                  <p>[Ej. PC / Consola · Uso casual, competitivo o estudio]</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-2 interview-notes-grid">
+            <div class="buyer-slot">
+              <span class="buyer-slot-tag">Motivaciones y Qué Busca</span>
+              <p>[Anotar qué valora al elegir un producto: durabilidad, calidad-precio, rendimiento, estética, garantía local o asesoría]</p>
+            </div>
+            <div class="buyer-slot">
+              <span class="buyer-slot-tag">Frenos, Dudas y Canales</span>
+              <p>[Anotar dudas al comprar, presupuesto habitual, redes que usa y promociones que le motivan]</p>
+            </div>
+          </div>
+
+          <blockquote class="interview-quote-box">
+            «Espacio para una frase representativa o cita textual destacada de la entrevista.»
+          </blockquote>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. MERCADO OBJETIVO EN 4 RECUADROS -->
     <section class="page-section">
       <div class="container">
         <div class="section-intro">
@@ -104,7 +182,7 @@
       </div>
     </section>
 
-    <!-- TEMA 2: ESTADÍSTICAS DE LA ENCUESTA -->
+    <!-- 3. ESTADÍSTICAS DE LA ENCUESTA -->
     <section class="page-section">
       <div class="container">
         <div class="section-intro">
